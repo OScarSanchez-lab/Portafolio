@@ -265,3 +265,14 @@ if (rotator && !prefersReducedMotion) {
     }, 350);
   }, 2800);
 }
+
+// Pantalla de carga: se muestra al menos un par de rebotes de la gota y se retira al terminar de cargar.
+const loader = document.getElementById('loader');
+if (loader) {
+  const startedAt = performance.now();
+  const minTime = prefersReducedMotion ? 500 : 2600;
+  const hideLoader = () => { loader.classList.add('is-done'); setTimeout(() => loader.remove(), 800); };
+  const whenReady = () => setTimeout(hideLoader, Math.max(0, minTime - (performance.now() - startedAt)));
+  if (document.readyState === 'complete') whenReady(); else window.addEventListener('load', whenReady, { once: true });
+  setTimeout(hideLoader, 8000);
+}
