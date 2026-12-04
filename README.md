@@ -1,4 +1,7 @@
 # Portafolio de Oscar Sánchez Villarruel
+<img width="1293" height="670" alt="image" src="https://github.com/user-attachments/assets/2a272e7b-f8b1-4b07-a287-5ddb71be4119" />
+
+https://portafolio-kohl-nu-65.vercel.app
 
 Portafolio web personal de **Oscar Sánchez Villarruel**, estudiante de *Desarrollo de Aplicaciones Multiplataforma (DAM)* en La Salle Gràcia (Barcelona). Está pensado para que un reclutador entienda en pocos segundos **quién soy, qué sé hacer, qué he construido y cómo contactarme**.
 
